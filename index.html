@@ -678,10 +678,10 @@
 
     .cert-org {
       font-family: var(--font-heading);
-      font-size: 1.28rem;
+      font-size: 1.38rem;
       font-weight: 700;
       color: #0f5c54;
-      margin: 0 0 2px 0;
+      margin: 2px 0 6px 0;
     }
 
     .cert-kicker {
@@ -1341,8 +1341,7 @@
                 <div class="cert-footer-block">
                   <div class="cert-verify-meta">
                     <div>เลขที่เกียรติบัตร: <strong id="cert-no-val">กำลังออกเลข...</strong></div>
-                    <div>รหัสยืนยัน: <strong id="cert-verify-val">-</strong></div>
-                    <div>รหัสนิสิต: <strong id="cert-student-id-val">-</strong></div>
+                    <div>รหัสยืนยัน: <strong id="cert-verify-val">-</strong></div>                    
                   </div>
 
                   <div class="cert-sign-block">
@@ -1775,8 +1774,7 @@
         document.getElementById('cert-recipient-name').textContent = cert.fullName;
         document.getElementById('cert-date-text').textContent = 'ให้ไว้ ณ วันที่ ' + (cert.issuedDateText || GAS_CONFIG.certDateText);
         document.getElementById('cert-no-val').textContent = cert.certificateNo;
-        document.getElementById('cert-verify-val').textContent = cert.verificationCode;
-        document.getElementById('cert-student-id-val').textContent = cert.studentId;
+        document.getElementById('cert-verify-val').textContent = cert.verificationCode;        
         document.getElementById('cert-status-sub').textContent = 'เลขที่เกียรติบัตร: ' + cert.certificateNo + ' • รหัสยืนยัน: ' + cert.verificationCode;
         renderCertificateQr(cert);
         btnCertPdf.disabled = false;
@@ -2060,8 +2058,7 @@
         document.getElementById('cert-recipient-name').textContent = state.fullName;
         document.getElementById('cert-date-text').textContent = 'ให้ไว้ ณ วันที่ ' + GAS_CONFIG.certDateText;
         document.getElementById('cert-no-val').textContent = 'กำลังออกเลข...';
-        document.getElementById('cert-verify-val').textContent = 'กำลังสร้างรหัส...';
-        document.getElementById('cert-student-id-val').textContent = state.studentId;
+        document.getElementById('cert-verify-val').textContent = 'กำลังสร้างรหัส...';        
         document.getElementById('cert-status-sub').textContent = 'กำลังบันทึกคะแนนและออกเลขที่เกียรติบัตรจากเซิร์ฟเวอร์...';
 
         // Populate RQ Report
